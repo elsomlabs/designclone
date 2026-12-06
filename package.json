@@ -1,17 +1,17 @@
 {
-  "name": "ai-website-clone-template",
-  "version": "0.6.2",
+  "name": "designclone",
+  "version": "1.0.0",
   "private": true,
-  "description": "Clone any website into a clean, modern Next.js codebase using AI coding agents",
-  "author": "JCodesMore",
+  "description": "Elsom Labs tool for rebuilding a website as a clean, editable Next.js codebase with an AI coding agent",
+  "author": "Elsom Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/elsomlabs/designclone.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://github.com/elsomlabs/designclone",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/elsomlabs/designclone/issues"
   },
   "keywords": [
     "claude-code",
